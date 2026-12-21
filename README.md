@@ -1,8 +1,15 @@
 # Unconditional Converse for Deterministic Finite-Memory Binary Hypothesis Testing
 
+[![Palomar PALOMAR-2026-12-21-000016](https://data.palomar-registry.org/badges/PALOMAR-2026-12-21-000016.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000016&version=1)
+[![ORCID 0009-0001-8385-9704](https://img.shields.io/badge/ORCID-0009--0001--8385--9704-a6ce39)](https://orcid.org/0009-0001-8385-9704)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
+
 Machine-checked **Lean 4.37.1 + Mathlib v4.37.1** formalization resolving the general converse for deterministic finite-memory binary hypothesis testing across the entire open parameter triangle $0 < q < p < 1$ — without any `unichain`, `irreducible`, or `aperiodic` restriction on the deterministic $S$-state transition graph.
 
-Prepared for registration in the [Palomar](https://palomar-registry.org/) formalization registry via [https://submit.palomar-registry.org/](https://submit.palomar-registry.org/).
+Registered in the [Palomar Registry](https://palomar-registry.org/) as **[`PALOMAR-2026-12-21-000016` (`v1`)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000016&version=1)**:
+- **Trust Level:** `high` (*Depends only on Mathlib* — `Challenge.lean` imports only `Mathlib.Analysis.SpecialFunctions.Log.Basic` and `Mathlib.Analysis.SpecialFunctions.Sqrt`)
+- **Result Origin:** `original` (`6,102` lines of Lean 4, verified by `Lean 4.37.1`, `Comparator`, `nanoda`, and `con-ron`)
+- **Pinned Verified Commit:** [`be4b3c8b33ad235037409399e799c299f86c7ce9`](https://github.com/PalomarArchive/patators-commits--hellman-cover-deterministic-converse--04d034d10d09/tree/be4b3c8b33ad235037409399e799c299f86c7ce9)
 
 - **Author:** Aleksei Voskresenskii ([ORCID `0009-0001-8385-9704`](https://orcid.org/0009-0001-8385-9704))
 - **Toolchain:** `leanprover/lean4:v4.37.1` + `mathlib4` `v4.37.1`
