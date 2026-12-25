@@ -1,0 +1,51 @@
+{
+  "title": "Unconditional Converse for Deterministic Finite-Memory Binary Hypothesis Testing",
+  "upload_type": "software",
+  "description": "<p>Unconditional finite-size and asymptotic converse for the Hellman-Cover (1970) and Berg-Ordentlich-Shayevitz (2020) deterministic finite-memory binary hypothesis testing problem across the entire open parameter triangle 0 &lt; q &lt; p &lt; 1. Without any unichain, irreducibility, or aperiodicity assumption on the deterministic S-state transition rule, this formalization proves that the Cesaro time-averaged Bayes error probability converges for every deterministic machine (including reducible, absorbing, periodic, and multi-recurrent chains) to an exact limit Pe satisfying Pe &gt;= (c_*(p, q) / S^2) * exp(-(E_rand(p, q) - eta(p, q)) * S), with explicit closed-form elementary functions 0 &lt; eta(p, q) &lt; E_rand(p, q) and c_*(p, q) &gt; 0. This establishes a universal strict error-exponent gap between deterministic and randomized finite-memory machines across all 0 &lt; q &lt; p &lt; 1, including the symmetric golden-ratio blind zone q in [(3 - sqrt(5))/2, 1/2) (p = 1 - q) and the one-sided low-SNR blind zones where the Berg-Ordentlich-Shayevitz bound degenerates at or above E_rand(p, q).</p><p>Machine-verified in Lean 4 + Mathlib with zero <code>sorry</code>, connected to the Action Sufficiency formal research program (<a href=\"https://doi.org/10.5281/zenodo.25601139\">doi:10.5281/zenodo.25601139</a>; Concept DOI <a href=\"https://doi.org/10.5281/zenodo.25601138\">10.5281/zenodo.25601138</a>).</p>",
+  "creators": [
+    {
+      "name": "Voskresenskii, Aleksei",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0001-8385-9704"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Mathlib",
+    "formal verification",
+    "Action Sufficiency Theory",
+    "hypothesis testing",
+    "finite memory",
+    "Hellman-Cover",
+    "Markov chains",
+    "cs.IT",
+    "math.PR",
+    "MSC 94A15",
+    "MSC 62F03",
+    "MSC 60J10",
+    "MSC 68Q45"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25601139",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/patators-commits/hellman-cover-deterministic-converse",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25430047",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-21-000016&version=1",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ]
+}
